@@ -1,0 +1,141 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap');
+
+@import "tailwindcss";
+
+/* دعم الوضع الليلي */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ربط ألوان Tailwind بنظام الألوان الديناميكي */
+@theme inline {
+  --color-tripora-bg: var(--tripora-bg);
+  --color-tripora-white: var(--tripora-card);
+  --color-tripora-dark: var(--tripora-text);
+  --color-tripora-muted: var(--tripora-muted);
+  --color-tripora-accent: var(--tripora-accent);
+  --color-tripora-sand: var(--tripora-sand);
+  --color-tripora-primary: var(--tripora-primary);
+  --color-tripora-border: var(--tripora-border);
+  --font-sans: "Tajawal", sans-serif;
+}
+
+/* الوضع النهاري */
+:root {
+  color-scheme: light;
+
+  --tripora-bg: #F7F9F8;
+  --tripora-card: #FFFFFF;
+  --tripora-text: #123B45;
+  --tripora-muted: #64748B;
+  --tripora-accent: #14B8A6;
+  --tripora-sand: #E9B872;
+  --tripora-primary: #0F766E;
+  --tripora-border: #E2E8F0;
+}
+
+/* الوضع الليلي */
+:root.dark {
+  color-scheme: dark;
+
+  --tripora-bg: #081C23;
+  --tripora-card: #102D36;
+  --tripora-text: #F1F5F9;
+  --tripora-muted: #CBD5E1;
+  --tripora-accent: #14B8A6;
+  --tripora-sand: #E9B872;
+  --tripora-primary: #5EEAD4;
+  --tripora-border: #25434C;
+}
+
+/* الإعدادات العامة */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family: "Tajawal", sans-serif;
+  background-color: var(--tripora-bg);
+  color: var(--tripora-text);
+  direction: rtl;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+::selection {
+  background-color: #0F766E;
+  color: white;
+}
+
+/* زر رئيسي مناسب للوضعين */
+.btn-primary {
+  background-color: #0F766E;
+  color: #FFFFFF;
+  transition: background-color 0.3s, transform 0.3s;
+}
+
+.btn-primary:hover {
+  background-color: #0B5D57;
+  transform: translateY(-2px);
+}
+
+/* تحسين ظهور التركيز عند استخدام لوحة المفاتيح */
+:focus-visible {
+  outline: 3px solid #14B8A6;
+  outline-offset: 4px;
+}
+
+/* تخصيص شريط التمرير */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--tripora-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #0F766E;
+  border-radius: 10px;
+}
+
+/* حركة ظهور ناعمة */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeUp 0.7s ease-out both;
+}
+
+/* احترام إعدادات المستخدم لتقليل الحركة */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
