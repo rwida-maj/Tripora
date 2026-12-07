@@ -1,16 +1,89 @@
-# React + Vite
+# 🌍 Tripora | تريبورا
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+### Discover the World Your Way
 
-Currently, two official plugins are available:
+Tripora is a modern Arabic travel consultation and interactive
+trip planning platform designed to help travelers explore
+destinations, estimate travel budgets, generate personalized
+itineraries, and submit consultation requests.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🔗 Live Demo
 
-## React Compiler
+https://tripora-mocha.vercel.app/
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the ESLint configuration
+- Modern and responsive Arabic RTL interface.
+- Light and dark modes.
+- Interactive destination image carousel.
+- Six travel consultation services.
+- Natural and scenic destination exploration.
+- Interactive travel budget calculator.
+- Personalized daily travel itineraries.
+- Accommodation level selection.
+- Travel interest customization.
+- Consultation booking with itinerary attachment.
+- Real email submissions using Web3Forms.
+- Responsive design for desktop and mobile devices.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Technologies
+
+- React
+- Vite
+- JavaScript
+- Tailwind CSS
+- Lucide React
+- Web3Forms
+- Git & GitHub
+- Vercel
+
+## 📋 Development Approach
+
+The project follows Spec-Driven Development (SDD).
+
+Requirements, features, business logic, and acceptance
+criteria were documented in SPEC.md before implementation.
+
+## 🚀 Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/rwida-maj/Tripora.git
+cd Tripora
+npm install
+```
+
+Create a `.env.local` file:
+
+```env
+VITE_WEB3FORMS_ACCESS_KEY=your_access_key
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Build for production:
+
+```bash
+npm run build
+```
+
+## 📌 Important Note
+
+Travel costs are illustrative estimates.
+Consultation requests do not represent confirmed reservations.
+
+## 👩‍💻 Developer
+
+**Rwida Maged**
+
+Developed as a practical workshop project focused on
+Vibe Coding and Spec-Driven Development.
+
+---
+
+Made with passion for travel, technology, and innovation.
